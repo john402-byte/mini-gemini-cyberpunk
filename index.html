@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER_CORE // NEURAL INTERFACE</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div><i class="fas fa-microchip"></i> CYBER_CORE V2.0 // NEURAL_LINK</div>
+        <div id="status" style="color: var(--terminal-green);">SYSTEM_ONLINE</div>
+    </header>
+
+    <div id="chat-container">
+        <div class="message ai-msg">CONEXIÓN ESTABLECIDA. Soy tu interfaz de IA multimodal. Puedo leer texto y analizar archivos visuales. Esperando comandos...</div>
+    </div>
+
+    <div class="input-area">
+        <label for="image-input" class="btn" title="Cargar Imagen">
+            <i class="fas fa-camera"></i>
+        </label>
+        <input type="file" id="image-input" accept="image/*">
+        <input type="text" id="user-input" placeholder="Escribe comando o analiza imagen..." autofocus>
+        <button class="btn" id="send-btn"><i class="fas fa-paper-plane"></i></button>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
